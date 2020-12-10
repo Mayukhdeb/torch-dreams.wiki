@@ -17,7 +17,7 @@ dreamy_boi = dreamer(model)
 """
 feel free to use more layers for experiments 
 """
-layers_to_use = [model.Mixed_6c.branch7x7_1.conv]\
+layers_to_use = [model.Mixed_6c.branch7x7_1.conv]
 ```
 
 The next step now would be to define a `custom_func` that would enable use to selectively optimize a single channel. We could've made a simpler function, but this would be useful when we'll be running the optimizations on a lot of channels
